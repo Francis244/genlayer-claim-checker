@@ -30,5 +30,5 @@ Intelligent Contracts, AI, fact-checking, web access, LLM, education
 - README with Studio deploy steps and example
 
 ## Notes for reviewer
-Not yet deployed on-chain at submission-prep time. Deploy in Studio (no constructor args), then add contract address to README/submission if the form asks for it.
+Deployed on StudioNet 13 Dec 2026: contract 0x95fE1c3966322957Bb67dE54f3a0dcB62866B4d0 (https://explorer-studio.genlayer.com/address/0x95fE1c3966322957Bb67dE54f3a0dcB62866B4d0), deploy tx 0x63fc02d93942416adcf8395844a8d889b485c5fb91a5394986ad073bc32e14db, test check SUPPORTED tx 0xfd810a4afecc4b2f0f62db0d4bc5cf3757c080407fafb0f1c480b75495c4030b.
 Example: claim "GenLayer Intelligent Contracts are written in Python", source https://docs.genlayer.com/FAQ → expected SUPPORTED.

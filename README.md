@@ -49,7 +49,10 @@ Expected verdict: `SUPPORTED`
 
 ## Status
 
-Built for the GenLayer Portal Builder contribution (Projects). Not yet deployed on-chain; deploy in Studio and add the contract address here after deployment.
+Built for the GenLayer Portal Builder contribution (Projects).
+
+**Deployed on GenLayer StudioNet (13 Dec 2026):** contract `0x95fE1c3966322957Bb67dE54f3a0dcB62866B4d0` — explorer: https://explorer-studio.genlayer.com/address/0x95fE1c3966322957Bb67dE54f3a0dcB62866B4d0
+Deploy tx: `0x63fc02d93942416adcf8395844a8d889b485c5fb91a5394986ad073bc32e14db`. Test `check_claim("GenLayer Intelligent Contracts are written in Python", "https://docs.genlayer.com/developers/intelligent-contracts/introduction")` returned **SUPPORTED** (tx `0xfd810a4afecc4b2f0f62db0d4bc5cf3757c080407fafb0f1c480b75495c4030b`); `get_total()` = 2 after two test checks.
 
 ## License
 
