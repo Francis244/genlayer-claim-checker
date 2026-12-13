@@ -4,7 +4,7 @@ from genlayer import *
 LABELS = ("SUPPORTED", "REFUTED", "UNCLEAR")
 
 
-class Contract(gl.Contract):
+class ClaimCheck(gl.Contract):
     owner: Address
     total_checks: u256
     last_claim: str
